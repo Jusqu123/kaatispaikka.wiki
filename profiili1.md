@@ -1,4 +1,5 @@
 # Persoona 1
+[kotiinvienti](https://www.lucidchart.com/publicSegments/view/4bb978ea-21c5-4b4a-bbb7-f2a6a45299c9/image.png)
 
 ![PetCapsuleOhjeetKotiin](https://www.lucidchart.com/publicSegments/view/4bb978ea-21c5-4b4a-bbb7-f2a6a45299c9/image.png)
 
