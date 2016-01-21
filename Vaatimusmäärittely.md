@@ -96,12 +96,12 @@ Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
   * [Linkki asiakasprofiiliin 1](profiili1)
   * [Linkki asiakasprofiiliin 2](profiili2)
   * [Linkki asiakasprofiiliin 3](profiili3)
- * [Linkki asiakasprofiiliin 3](profiili4)
- * [Linkki asiakasprofiiliin 3](profiili5)
- * [Linkki asiakasprofiiliin 3](profiili6)
- * [Linkki asiakasprofiiliin 3](profiili7)
- * [Linkki asiakasprofiiliin 3](profiili8)
- * [Linkki asiakasprofiiliin 3](profiili9)
+  * [Linkki asiakasprofiiliin 4](profiili4)
+  * [Linkki asiakasprofiiliin 5](profiili5)
+  * [Linkki asiakasprofiiliin 6](profiili6)
+  * [Linkki asiakasprofiiliin 7](profiili7)
+  * [Linkki asiakasprofiiliin 8](profiili8)
+  * [Linkki asiakasprofiiliin 9](profiili9)
 
 
 ## Sidosryhmäkartta (Stakeholder map)
