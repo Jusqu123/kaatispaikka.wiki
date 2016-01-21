@@ -1,5 +1,7 @@
 # Persoona 1
 
+![PetCapsuleOhjeetKotiin](https://www.lucidchart.com/publicSegments/view/4bb978ea-21c5-4b4a-bbb7-f2a6a45299c9/image.png)
+
 ![](https://openclipart.org/image/300px/svg_to_png/219445/Young.png&disposition=attachment)
 
   * Jarno Purnu
