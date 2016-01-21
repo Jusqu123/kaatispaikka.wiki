@@ -1,8 +1,9 @@
 ##Welcome to the kaatispaikka wiki!
 #Dragon
-###wizurd
+_wizurd_
 * moi moi moi
 * moi moi moi
 * moi moi moi
 * moi moi moi
 * moi moi moi
+
