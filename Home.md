@@ -1,8 +1,8 @@
 ##Welcome to the kaatispaikka wiki!
-
-*
-*moi moi moi
-*moi moi moi
-*moi moi moi
-*moi moi moi
-*moi moi moi
+#Dragon
+###wizurd
+* moi moi moi
+* moi moi moi
+* moi moi moi
+* moi moi moi
+* moi moi moi
