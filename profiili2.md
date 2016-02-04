@@ -1,21 +1,20 @@
 # Persoona 2
 
-![](https://openclipart.org/image/300px/svg_to_png/315/TheresaKnott-worldlabel-ladyface.png&disposition=attachment)
+#Jarno Purnu
+Jarno on 28 vuotias tradenomi.
+Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B projektimyyjänä KS-Wastemanagement jätepalvelussa. Jarno harrastaa monipuolisesti liikuntaa. Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla. Jarmolla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
 
-## Persoona
+##Arvo: 
+Uskalikot, vaikuttajat
 
-  * Olga Tammimäki
-  * Olga on 36-vuotias toimintaterapia opiskelija. Hän on alanvaihtaja, sillä hän on aikaisemmalta ammatiltaan artesaani, 
-mutta alan töitä on ollut todella vaikea saada. Toisaalta vuodet ovat vierähtäneet lasten kanssa kotona, mutta nyt kun nuorinkin on koulussa, on aika miettiä omaa ammatillista tulevaisuutta. Olga asuu Petäjävedellä omakotitalossa. Hän harrastaa omavarasitaloutta ja pitää eettisyyttä merkittävänä tekijänä. Tammimäen suvulla on maatila, joka on ollut tyhjillään viimeiset 10 vuotta. Tilalle olisi hyvä löytää uutta käyttöä.
+##Ryhmä/segmentti:
 
-  * Arvo: Avoin etsijä
+Mahdollinen asiakas
 
-### Ryhmä/segmentti:
+##Välineet ja vehkeet:
 
-Mahdollinen PetCapsule-yrittäjä
-
+Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+![](https://www.lucidchart.com/publicSegments/view/6372925d-6aff-41d7-a600-046eb359a3c9/image.png)
 
 
-### Välineet ja vehkeet:
-
-Googlen käyttö ja dokumenttien kirjoittelu sujuu. Puhelin aplikaatioita tarpeen mukaan. 
+[appi](https://www.lucidchart.com/publicSegments/view/6372925d-6aff-41d7-a600-046eb359a3c9/image.png)
