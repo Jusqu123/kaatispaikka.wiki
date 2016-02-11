@@ -193,7 +193,7 @@ Tietojen suojaus
 ## Käyttötapaukset
 
 ### Tärkeimmät käyttötapaukset kuvana
-
+![](https://www.lucidchart.com/publicSegments/view/b166b00a-172a-4621-ad29-d9158c24d173/image.png)
 ![](https://www.lucidchart.com/publicSegments/view/d65ff2f5-5fe3-4a1e-a313-7e63f7ced1b1/image.png)
 ![](https://www.lucidchart.com/publicSegments/view/7292faf2-5ef4-4460-a148-858cb1e8bead/image.png)
 
