@@ -227,6 +227,8 @@ Tietojen suojaus
 
 ###Käyttötapaus 9
 
+[yhdistäminen palveluun](https://github.com/Jusqu123/kaatispaikka/wiki/Palveluun-yhdist%C3%A4minen)
+
 ## Riskit  (Risks)
 
    * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..
