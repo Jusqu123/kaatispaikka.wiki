@@ -103,6 +103,7 @@ Tässä linkit jokaiseen tekemäämme asiakasprofiiliin.
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
+                                    Videopuhelun asiakaspolku
 ![](https://www.lucidchart.com/publicSegments/view/7199b9af-df7e-414b-8680-3f7a668708ce/image.png)
 
 Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
