@@ -9,6 +9,7 @@ Miten käyttäjä suorittaa videopuhelun
 ###Laatija	Sampsa Kautto
 
   * Päiväys / Versio	11.02.2016/Version 1
+
   * Prosessi	
     Videopuhelun soittamiseen.
 	
