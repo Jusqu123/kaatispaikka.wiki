@@ -49,7 +49,8 @@ Alkuperäinen lähde: wikipedia.org
 (P1)
   * 4	 Järjestelmä tallentaa rekisteröitymisen kantaan ja ilmoittaa käyttäjälle tallentamisesta.
   * 5	
-![PetCapsulen rekisteröinti sovellukseen](https://www.lucidchart.com/publicSegments/view/8225adf4-808f-495a-86bc-6b2c8f78e706/image.png)
+
+![PetCapsulen rekisteröinti sovellukseen](https://www.lucidchart.com/publicSegments/view/89f8f0f3-7f2d-4d70-b6cd-9a2189572e9d/image.png)
 
 
 ### Poikkeukset
