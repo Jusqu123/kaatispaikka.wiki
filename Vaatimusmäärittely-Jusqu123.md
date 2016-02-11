@@ -104,9 +104,8 @@ Tässä linkit jokaiseen tekemäämme asiakasprofiiliin.
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 ![Käyttöönotto-Blueprint](https://www.lucidchart.com/publicSegments/view/4bb978ea-21c5-4b4a-bbb7-f2a6a45299c9/image.png)
 
-![](https://www.lucidchart.com/publicSegments/view/6372925d-6aff-41d7-a600-046eb359a3c9/image.png)
-                                    Videopuhelun asiakaspolku
-![](https://www.lucidchart.com/publicSegments/view/7199b9af-df7e-414b-8680-3f7a668708ce/image.png)
+
+                                    
 
 Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
 
@@ -144,8 +143,8 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
 
-* lorem ipsum
-* Blue Print-kuva ?
+* Lisäosan käyttö
+![](https://www.lucidchart.com/publicSegments/view/6372925d-6aff-41d7-a600-046eb359a3c9/image.png)
 
 ### Asiakaspolku Videopuhelun käyttö [asiakasprofiili_3] näkökulmasta
 ![](https://www.lucidchart.com/publicSegments/view/7199b9af-df7e-414b-8680-3f7a668708ce/image.png)
