@@ -160,10 +160,12 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Ominaisuus 1
 
-  * Kuvaus
+  * Lisälaitteiden Tilaus
   * Ominaisuuteen liittyvät vaatimukset ?
+Verkkokauppa
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
+Tietojen suojaus
 
 ### Ominaisuus 2
 
@@ -202,8 +204,8 @@ ohjelmiston osa-alueita/lohkoja?
 
 
 ### Käyttötapaus 2
-
-   * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+ 
+[Rekisteröityminen]( Käyttötapauskuvaus Lisälaitteiden tilaus ) 
 
 ### Käyttötapaus 3
 
