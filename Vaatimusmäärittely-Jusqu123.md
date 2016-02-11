@@ -147,10 +147,10 @@ ohjelmiston osa-alueita/lohkoja?
 * lorem ipsum
 * Blue Print-kuva ?
 
-### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
+### Asiakaspolku Videopuhelun käyttö [asiakasprofiili_3] näkökulmasta
+![](https://www.lucidchart.com/publicSegments/view/7199b9af-df7e-414b-8680-3f7a668708ce/image.png)
+* Asiakkaalle neuvotaan videopuhelun käyttö
 
-* lorem ipsum
-* Blue Print-kuva ?
 
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
