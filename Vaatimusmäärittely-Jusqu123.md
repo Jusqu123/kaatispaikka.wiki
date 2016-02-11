@@ -213,6 +213,16 @@ ohjelmiston osa-alueita/lohkoja?
 
    * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
+###Käyttötapaus 5
+
+###Käyttötapaus 6
+
+###Käyttötapaus 7
+Videopuhelun käyttäminen
+###Käyttötapaus 8
+
+###Käyttötapaus 9
+
 ## Riskit  (Risks)
 
    * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..
