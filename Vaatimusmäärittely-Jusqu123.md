@@ -216,7 +216,7 @@ Tietojen suojaus
  [Etäyhteys](https://github.com/Jusqu123/kaatispaikka/wiki/K%C3%A4ytt%C3%B6tapauskuvaus-4-et%C3%A4yhteys)
 
 ###Käyttötapaus 5
-
+[Lisäosan aktivointi](https://github.com/Jusqu123/kaatispaikka/wiki/K%C3%A4ytt%C3%B6tapauskuvaus-5-Lis%C3%A4osan-k%C3%A4ytt%C3%B6notto)
 ###Käyttötapaus 6
 
 ###Käyttötapaus 7
