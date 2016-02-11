@@ -213,7 +213,7 @@ Tietojen suojaus
 
 ### Käyttötapaus 4
 
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+ [Etäyhteys](https://github.com/Jusqu123/kaatispaikka/wiki/K%C3%A4ytt%C3%B6tapauskuvaus-4-et%C3%A4yhteys)
 
 ###Käyttötapaus 5
 
