@@ -220,7 +220,8 @@ Tietojen suojaus
 ###Käyttötapaus 6
 
 ###Käyttötapaus 7
-Videopuhelun käyttäminen
+[Kirjautuminen](https://github.com/Jusqu123/kaatispaikka/wiki/Video-puhelun-k%C3%A4ytt%C3%A4minen)
+
 ###Käyttötapaus 8
 
 ###Käyttötapaus 9
