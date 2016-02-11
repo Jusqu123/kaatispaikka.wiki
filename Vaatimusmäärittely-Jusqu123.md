@@ -223,6 +223,7 @@ Tietojen suojaus
 [Kirjautuminen](https://github.com/Jusqu123/kaatispaikka/wiki/Video-puhelun-k%C3%A4ytt%C3%A4minen)
 
 ###Käyttötapaus 8
+ [Videopuhelun soittaminen](https://github.com/Jusqu123/kaatispaikka/wiki/Videopuhelun-soittaminen)
 
 ###Käyttötapaus 9
 
