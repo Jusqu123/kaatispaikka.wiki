@@ -196,7 +196,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 1
 
-   ![käyttöönotto](https://www.lucidchart.com/publicSegments/view/8fe0c3bc-b795-447f-8b49-6ae2a895b148/image.png)
+   [Rekisteröityminen]( kayttotapauskuvaus tunnuksen luominen )
 
 [käyttöönotto](https://www.lucidchart.com/publicSegments/view/8fe0c3bc-b795-447f-8b49-6ae2a895b148/image.png)
 
