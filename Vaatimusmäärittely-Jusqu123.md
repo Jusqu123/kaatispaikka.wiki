@@ -205,11 +205,11 @@ Tietojen suojaus
 
 ### Käyttötapaus 2
  
-[Lisälaitteiden Tilaus]( Käyttötapauskuvaus Lisälaitteiden tilaus ) 
+[ tunnuksen luominen]( kayttotapauskuvaus tunnuksen luominen ) 
 
 ### Käyttötapaus 3
 
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+  [Lisälaitteiden Tilaus]( Käyttötapauskuvaus Lisälaitteiden tilaus ) 
 
 ### Käyttötapaus 4
 
