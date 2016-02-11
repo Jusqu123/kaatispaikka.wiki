@@ -205,7 +205,7 @@ Tietojen suojaus
 
 ### Käyttötapaus 2
  
-[Rekisteröityminen]( Käyttötapauskuvaus Lisälaitteiden tilaus ) 
+[Lisälaitteiden Tilaus]( Käyttötapauskuvaus Lisälaitteiden tilaus ) 
 
 ### Käyttötapaus 3
 
