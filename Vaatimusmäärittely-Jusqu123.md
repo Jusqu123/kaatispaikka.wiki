@@ -1,6 +1,6 @@
 # Dokumentista
 
-Tämä dokumentti on "elävä"-dokumentti, joka päivittyy jatkuvasti. Se on karkea vaatimusmäärittelydokumentin runko, jota voi käyttää projektien vaatimusmäärittelyn pohjana. Rakennetta saa ja pitää muokata! Tavoitteena on luoda dokumentti, joka yhdistää palvelumuotoilun ja ohjelmistosuunnittelun saumattomasti yhteen. Tekijä ei ota mitään vastuuta dokumentin sisällöstä.
+Tämä dokumentti on "elävä"-dokumentti, joka päivittyy jatkuvasti. Se on karkea vaatimusmäärittelydokumentti Tavoitteena on luoda dokumentti, joka yhdistää palvelumuotoilun ja ohjelmistosuunnittelun saumattomasti yhteen. Tekijä ei ota mitään vastuuta dokumentin sisällöstä.
 
 
 
@@ -17,8 +17,8 @@ Salattu/Julkinen
 ### Oikeudet
 
 Jusqu123
-
-
+Saamari
+JarmoLuostarinen
 
 ## Sisältö
 
@@ -84,14 +84,7 @@ Tunnistetut asiakasprofiilit
 
 ## Asiakasprofiilit (Customer Profiles)
 
-Esimerkkejä! korvatkaa
-
-  * Asiakas 1, Mauno Mainio, 67, eläkeläinen, Vierumäki, kotosin Pohjois-Savosta (Matematiikan opettaja)
-  * Asiakas 2, Riku Rikas, 30, IT Yrittäjä, asuinpaikka tuntematon, kotoisin nomands land 
-  * Asiakas 3, Siiri Koikkalainen 99, suurmummo, Hankasalmi, (Sokea)
-  * Asiakas 4, John Rambu, 55, tuntematon, Helsinki, (Bad Man)
-
-Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
+Tässä linkit jokaiseen tekemäämme asiakasprofiiliin.
 
   * [Linkki asiakasprofiiliin 1](profiili1)
   * [Linkki asiakasprofiiliin 2](profiili2)
@@ -141,8 +134,9 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
 
-* lorem ipsum
-* Blue Print-kuva ?
+![käyttöönotto](https://www.lucidchart.com/publicSegments/view/8fe0c3bc-b795-447f-8b49-6ae2a895b148/image.png)
+
+[käyttöönotto](https://www.lucidchart.com/publicSegments/view/8fe0c3bc-b795-447f-8b49-6ae2a895b148/image.png)
 
 
 ### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
@@ -200,7 +194,9 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 1
 
-   * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   ![käyttöönotto](https://www.lucidchart.com/publicSegments/view/8fe0c3bc-b795-447f-8b49-6ae2a895b148/image.png)
+
+[käyttöönotto](https://www.lucidchart.com/publicSegments/view/8fe0c3bc-b795-447f-8b49-6ae2a895b148/image.png)
 
 ### Käyttötapaus 2
 
