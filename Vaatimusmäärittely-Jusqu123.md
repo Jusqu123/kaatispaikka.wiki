@@ -102,6 +102,7 @@ Tässä linkit jokaiseen tekemäämme asiakasprofiiliin.
 ![](https://www.lucidchart.com/publicSegments/view/a22d9116-602d-4e80-a576-af3f53a1d4b5/image.png)
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
+![Käyttöönotto-Blueprint](https://www.lucidchart.com/publicSegments/view/4bb978ea-21c5-4b4a-bbb7-f2a6a45299c9/image.png)
 
 ![](https://www.lucidchart.com/publicSegments/view/6372925d-6aff-41d7-a600-046eb359a3c9/image.png)
                                     Videopuhelun asiakaspolku
