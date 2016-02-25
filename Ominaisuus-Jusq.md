@@ -1,12 +1,12 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus Musiikin Toisto
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
+* Ominaisuuden vastuuhenkilö: Juuso Jokio
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
-
+Omistaja voi soittaa lemmikilleen musiikkia pet capsule sovellukseen linkitetyn puhelimen kautta etänä.
+Lemmikille voidaan myös laittaa radio kuulumaan.
 
 ### Käyttötapaukset (Use Cases)
 
@@ -18,9 +18,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* _Käyttäjänä haluan, että pystyn ajastamaan musiikin keston ja musiikin äänenvoimakkuuden, koska se tuo minulle turvallisen olon_
+* _Ylläpitäjänä haluan, että musiikkia ei voida soittaa montaa tuntia putkeen
 
 ### Käyttöliittymänäkymä/mock
 
@@ -29,17 +28,18 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjä näkee jatkuvasti ruudulla "Petcapsule"-logon
+*
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
+* Uuden kappaleen vaihtaminen saa kestää enintään < 5.0 s
 * 
 
 ### Ominaisuuteen liittyvät rajaukset
 
 * Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+*Äänen voimakkuus on rajoitettu 50 dsb
 
 
 ### Testauksessa huomioitavaa:
@@ -49,6 +49,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 
 ### Aikataulu/Roadmap
+
+
 
 
 
