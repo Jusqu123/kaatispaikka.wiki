@@ -20,7 +20,7 @@ Kättäjänä haluan että jos olen myöhään ulkona niin voin laitaa lemmikill
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![](https://raw.githubusercontent.com/Jusqu123/kaatispaikka/master/lamppu.png)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
