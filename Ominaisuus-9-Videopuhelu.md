@@ -23,7 +23,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Käyttöliittymänäkymä/mock
 
-![]https://raw.githubusercontent.com/Jusqu123/kaatispaikka/master/Videopuhelu.png)
+![](https://raw.githubusercontent.com/Jusqu123/kaatispaikka/master/Videopuhelu.png)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
