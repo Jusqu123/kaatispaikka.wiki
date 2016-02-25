@@ -24,16 +24,18 @@ Käyttäjän haluan että lemmikkini saa liikuntaa vaikka en ole itse paikalla
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Käyttäjä näkee kuinka monta palloa koneessa on jäljellä
+* Palloja max 15
+* Käyttäjä lataa itse tykin paikan päällä
 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-Pallo ei saa lentää kovempaa kuin 1 metrin pituudelle
-* 
+*Pallo ei saa lentää kovempaa kuin 1 metrin pituudelle
+* Pallo saa olla halkaisijaltaan 15 cm 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+*-
 
 
 ### Testauksessa huomioitavaa:
