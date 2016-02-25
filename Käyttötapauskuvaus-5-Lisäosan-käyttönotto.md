@@ -4,7 +4,7 @@ Käyttäjä hallinnoi Pet capsulen lisä-ominaisuuksia
 
 Kuva
 
-##Case2-Lisälaitteen aktivoiminen
+##Lisälaitteen aktivoiminen
 -Käyttäjä avaa petcapsulen yhteyden
 -Käyttäjä valitsee Petcapsule sovelluksesta lisäosan.
 -Aktivoi laitteen tuotekoodilla, joka tulee lisäosan mukana.
