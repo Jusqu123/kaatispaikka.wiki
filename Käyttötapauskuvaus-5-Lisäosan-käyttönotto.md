@@ -45,4 +45,4 @@ Lopputulos
 
 Lisälaite on aktivoitu tietylle käyttäjälle ja on näin tämän käyttäjän sovelluksen osa
 
-* KJäyttötiheys on vaihteleva.
+* Käyttötiheys on vaihteleva.
