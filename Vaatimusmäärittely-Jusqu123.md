@@ -158,7 +158,7 @@ ohjelmiston osa-alueita/lohkoja?
   * Mitä ovat oleelliset ominaiduudet ?
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Ominaisuus 1
+### Ominaisuus 1 Sähköpanta
 (https://github.com/JarmoLuostarinen/Kaatopaikka/wiki/Ominaisuus1)
   * Lisälaitteiden Tilaus
   * Ominaisuuteen liittyvät vaatimukset ?
@@ -167,15 +167,15 @@ Verkkokauppa
   * Testauksessa huomioitavaa
 Tietojen suojaus
 
-### Ominaisuus 2
-
+### Ominaisuus 2 Ruokinta-automaatti
+(https://github.com/JarmoLuostarinen/Kaatopaikka/wiki/Ominaisuus2)
   * Kuvaus
   * Ominaisuuteen liittyvät vaatimukset ?
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
 
-### Ominaisuus 3
-
+### Ominaisuus 3 Herkkuautomaatti
+(https://github.com/JarmoLuostarinen/Kaatopaikka/wiki/Ominaisuuskuvaus3)
   * Kuvaus
   * Ominaisuuteen liittyvät vaatimukset ?
   * UI-Näkymä ?
