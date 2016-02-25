@@ -190,6 +190,19 @@ Tietojen suojaus
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
+### Ominaisuus 7 Pallokone
+* Käyttäjä näkee monta palloa koneessa jäljellä
+![Pallokone](https://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-8-Lamppu/_edit)
+
+### Ominaisuus 8 Lamppu
+* Valaisin
+* Syttyy/sammuu 5 sekunnissa
+![Lamppu](https://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-8-Lamppu/_edit)
+
+### Ominaisuus 9 Videopuhelu
+* Käyttäjä kykenee soittamaan videopuhelun
+![Videopuhelu](https://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-9-Videopuhelu)
+
 ## Käyttötapaukset
 
 ### Tärkeimmät käyttötapaukset kuvana
