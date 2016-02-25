@@ -159,7 +159,7 @@ ohjelmiston osa-alueita/lohkoja?
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
 ### Ominaisuus 1
-
+(https://github.com/JarmoLuostarinen/Kaatopaikka/wiki/Ominaisuus1)
   * Lisälaitteiden Tilaus
   * Ominaisuuteen liittyvät vaatimukset ?
 Verkkokauppa
