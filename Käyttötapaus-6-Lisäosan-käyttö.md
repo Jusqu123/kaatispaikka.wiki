@@ -9,7 +9,8 @@ Kuva
 
 Jarmo Luostarinen.
 
-##Päiväys / Versio Kirjataan laatimispäivä ja versio. Prosessi Kuvataan mihin prosessiin käyttötapaus kuuluu. Esim. Asiakastietojen käsittelyprosessi. Käyttäjäroolit Kuvataan käyttötapauksen käyttäjäroolit Roolin oikeudet
+##Päiväys / Versio 
+25.2.2016 Prosessi Kuvataan mihin prosessiin käyttötapaus kuuluu. Esim. Asiakastietojen käsittelyprosessi. Käyttäjäroolit Kuvataan käyttötapauksen käyttäjäroolit Roolin oikeudet
 
 rooli 1 esim. käyttäjällä kaikki oikeudet 
 rooli 2 esim. Valvojalla oikeus sulkea/avata tunnukset
