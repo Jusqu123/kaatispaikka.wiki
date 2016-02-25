@@ -192,15 +192,18 @@ Tietojen suojaus
 
 ### Ominaisuus 7 Pallokone
 * Käyttäjä näkee monta palloa koneessa jäljellä
+
 (https://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-7-Pallokone)
 
 ### Ominaisuus 8 Lamppu
 * Valaisin
 * Syttyy/sammuu 5 sekunnissa
+
 (https://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-8-Lamppu)
 
 ### Ominaisuus 9 Videopuhelu
 * Käyttäjä kykenee soittamaan videopuhelun
+
 (https://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-9-Videopuhelu)
 
 ## Käyttötapaukset
