@@ -18,7 +18,7 @@ Käyttäjän haluan että lemmikkini saa liikuntaa vaikka en ole itse paikalla
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![](https://raw.githubusercontent.com/Jusqu123/kaatispaikka/master/Pallokone.png)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
