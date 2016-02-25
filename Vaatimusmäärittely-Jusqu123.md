@@ -193,7 +193,7 @@ Tietojen suojaus
 ### Ominaisuus 7 Pallokone
 * Käyttäjä näkee monta palloa koneessa jäljellä
 
-(https://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-7-Pallokone)
+(https://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-7-:-Pallo-kone)
 
 ### Ominaisuus 8 Lamppu
 * Valaisin
