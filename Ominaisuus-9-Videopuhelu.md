@@ -1,4 +1,4 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus Videopuhelu
 
 * Ominaisuuden vastuuhenkilö: Sampsa Kautto
 * Status (Ehdotus/Hyväksytty/Hylätty)
