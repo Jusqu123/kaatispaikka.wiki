@@ -51,3 +51,4 @@ Järjestelmä on tunnistanut käyttäjän tunnuksen ja salasanan ja on onnistunu
     Ainaki kun järjestelmään koitetaan kirjautua
 
 
+![](https://raw.githubusercontent.com/Jusqu123/kaatispaikka/master/Capture.PNG)
