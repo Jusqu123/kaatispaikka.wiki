@@ -2,7 +2,7 @@
 
 Käyttäjä hallinnoi Pet capsulen lisä-ominaisuuksia
 
-![] https://github.com/Jusqu123/kaatispaikka/blob/master/Pet-mock1.PNG
+![](https://github.com/Jusqu123/kaatispaikka/blob/master/Pet-mock1.PNG)
 
 
 ##Alkuperäinen lähde: wikipedia.org
