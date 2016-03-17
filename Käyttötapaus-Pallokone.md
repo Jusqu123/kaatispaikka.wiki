@@ -2,7 +2,7 @@
 
 Käyttäjä Pystyy ampumaan pallon lemmikilleen
 
-(https://ninjamock.com/Designer/NewWorkplace/iPad/napkin/0/Page1)
+(https://ninjamock.com/Designer/Workplace/2891726/Page1)
 
 
 
