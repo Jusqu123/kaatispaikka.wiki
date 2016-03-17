@@ -3,7 +3,7 @@
 Käyttäjä hallinnoi Pet capsulen lisä-ominaisuuksia
 
 ![](https://github.com/Jusqu123/kaatispaikka/blob/master/Pet-mock3.PNG)
-![](https://github.com/Jusqu123/kaatispaikka/blob/master/Pet-mock4.PNG)
+
 
 ##Lisälaitteen aktivoiminen
 -Käyttäjä avaa petcapsulen yhteyden
