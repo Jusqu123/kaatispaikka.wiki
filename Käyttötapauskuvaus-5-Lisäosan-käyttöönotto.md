@@ -2,7 +2,7 @@
 
 Käyttäjä hallinnoi Pet capsulen lisä-ominaisuuksia
 
-Kuva
+![](kaatispaikka/Pet-mock3.PNG)
 
 ##Lisälaitteen aktivoiminen
 -Käyttäjä avaa petcapsulen yhteyden
