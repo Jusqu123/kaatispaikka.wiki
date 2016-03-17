@@ -2,8 +2,8 @@
 
 Käyttäjä Pystyy ampumaan pallon lemmikilleen
 
-![](https://github.com/Jusqu123/kaatispaikka/blob/master/Pallokone%20Mock.PNG)
-![](https://github.com/Jusqu123/kaatispaikka/blob/master/Pallokone%20Mock%202.PNG)
+(https://github.com/Jusqu123/kaatispaikka/blob/master/Pallokone%20Mock.PNG)
+(https://github.com/Jusqu123/kaatispaikka/blob/master/Pallokone%20Mock%202.PNG)
 
 
 
