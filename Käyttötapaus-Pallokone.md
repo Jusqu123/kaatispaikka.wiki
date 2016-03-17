@@ -2,7 +2,7 @@
 
 Käyttäjä Pystyy ampumaan pallon lemmikilleen
 
-![](https://github.com/Jusqu123/kaatispaikka/blob/master/Pallokone%20Mock.PNG)
+(https://ninjamock.com/Designer/NewWorkplace/iPad/napkin/0/Page1)
 
 
 
