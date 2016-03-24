@@ -15,8 +15,8 @@ Tarkistamme toimiiko pallokoneen toiminto pallon ampuminen.
 Testaamme että pallo lähtee koneesta ja se kestää enimmäkseen 5 sekunttia toimninnon annosta.
 
     Vaatimus: Pallo lähtee koneesta ja ei kestä kauempaa kuin 5 sekunttia.
-    Käyttötapaus: UC12345
-    Ominaisuus: *(Pallokone)(https://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-9-Videopuhelu)
+    Käyttötapaus: [Use case](https://github.com/Jusqu123/kaatispaikka/wiki/K%C3%A4ytt%C3%B6tapaus-Pallokone)
+    Ominaisuus:[pallokone](https://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-7-:-Pallokone)
 
 ###Alkutilanne (Pre-state):
 
