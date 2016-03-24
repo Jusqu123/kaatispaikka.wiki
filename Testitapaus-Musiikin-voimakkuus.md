@@ -21,7 +21,7 @@ Tarkistetaan, ettei musiikin voimakkuus ylitä 50 desibeliä.
 
   * Vaatimus: [REQID10202]() Musiikin voimakkuus rajoitettu 50 desibeliin  
   * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [Musiikin Toisto](Ominaisuus Jusq)
+  * Ominaisuus: [Musiikin Toisto](Ominaisuus Musiikin Toisto)
 
 ### Alkutilanne (Pre-state): 
 
