@@ -16,7 +16,7 @@ Testaamme että pallo lähtee koneesta ja se kestää enimmäkseen 5 sekunttia t
 
     Vaatimus: Pallo lähtee koneesta ja ei kestä kauempaa kuin 5 sekunttia.
     Käyttötapaus: UC12345
-    Ominaisuus: (https://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-9-Videopuhelu)
+    Ominaisuus: *(Pallokone)(https://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-9-Videopuhelu)
 
 ###Alkutilanne (Pre-state):
 
