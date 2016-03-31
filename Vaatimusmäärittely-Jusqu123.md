@@ -1,10 +1,3 @@
-# Dokumentista
-
-Tämä dokumentti on "elävä"-dokumentti, joka päivittyy jatkuvasti. Se on karkea vaatimusmäärittelydokumentti Tavoitteena on luoda dokumentti, joka yhdistää palvelumuotoilun ja ohjelmistosuunnittelun saumattomasti yhteen. Tekijä ei ota mitään vastuuta dokumentin sisällöstä.
-
-
-
-
 
 ## Jusqun-palvelun/ohjelmiston vaatimusmäärittely
 
