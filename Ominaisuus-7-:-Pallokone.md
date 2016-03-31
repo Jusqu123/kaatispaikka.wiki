@@ -39,7 +39,8 @@ Käyttäjän haluan että lemmikkini saa liikuntaa vaikka en ole itse paikalla
 
 ### Ominaisuuteen liittyvät rajaukset
 
-*-
+* Pallo saa painaa maksimissaan 500 grammma
+* Laite on pitänyt ostaa Petcapsule storesta
 
 
 ### Testauksessa huomioitavaa:
