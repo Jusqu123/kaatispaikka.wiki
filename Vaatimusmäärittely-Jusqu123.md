@@ -144,7 +144,17 @@ ohjelmiston osa-alueita/lohkoja?
 [Herkkuautomaatti](https://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-Herkkuautomaatti)
   * Lemmikin palkitsemiseen tarkoitettu ominaisuus
  
+### Ominaisuus 4 Musiikin Toisto
+* Käyttäjä pystyy toistamaan musiikkia 
+[Musiikin Toisto](Ominaisuus 4 Musiikin Toisto)
 
+### Ominaisuus 5 Vesiautomaatti
+* Käyttäjä voi täyttää vesiastian
+[Vesiautomaatti](Ominaisuus 5 Vesiautomaatti)
+
+### Ominaisuus 6 Heiluttaja
+* heiluttaa petcapsulea tuudittaen
+[Heiluttaja](Ominaisuus 6 Petcapsulen Heiluttaja)
 
 ### Ominaisuus 7 Pallokone
 * Käyttäjä näkee monta palloa koneessa jäljellä
