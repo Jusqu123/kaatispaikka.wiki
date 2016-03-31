@@ -1,11 +1,11 @@
 
-## Jusqun-palvelun/ohjelmiston vaatimusmäärittely
+## PetCapsule-palvelun/ohjelmiston vaatimusmäärittely
 
 Dokumentin versionumero 1.0
 
 ### Materiaalin luokittelu
 
-Salattu/Julkinen
+Julkinen
 
 ### Oikeudet
 
