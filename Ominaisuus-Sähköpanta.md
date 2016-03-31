@@ -31,9 +31,10 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Panta toimii bluetooth-yhteydellä ja sähköisku voidaan antaa vain eläimen ollessa näkyvillä näyttöpäätteellä.
 
 
+
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
+* -
 * 
 
 ### Ominaisuuteen liittyvät rajaukset
@@ -43,8 +44,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Testauksessa huomioitavaa:
 
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
+* Sähköisku ei saa olla liian voimakas
 
 
 ### Aikataulu/Roadmap
