@@ -1,4 +1,4 @@
-![](https://github.com/Jusqu123/kaatispaikka/blob/master/New_user_mock.PNG)
+
 
 
 
@@ -18,7 +18,7 @@ Kiitokset alkuperäisen tekijöille!
 Käyttäjä rekisteröityy ensimmäistä kertaa palveluun
 
 ## Kuva
-
+![](https://github.com/Jusqu123/kaatispaikka/blob/master/New_user_mock.PNG)
 [Mock](https://www.fluidui.com/editor/live/preview/p_80ynsE83zTXE6kr4MNTpytHvpMBVx3zh.1459416140039)
 
 Alkuperäinen lähde: wikipedia.org
