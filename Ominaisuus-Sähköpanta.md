@@ -18,8 +18,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Alustavat käyttäjätarinat (User Storys)
 
 * _Käyttäjänä haluan, että voin videopuhelun yhteydessä antaa tarvittaessa sähköpannan avulla pienen sähköiskun, ellei kieltoa totella
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+
 
 ### Käyttöliittymänäkymä/mock
 
