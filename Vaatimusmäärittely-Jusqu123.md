@@ -102,14 +102,10 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 
 ## Palvelun osa-aluejako (Service Domain areas)
-
-Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
-
-Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
-
-  * Työpöytäversio ?
-  * Mobiiliversio ?
-  * Kenttäversio  
+Ohjelmasta on saatavilla
+  * Työpöytäversio 
+  * Mobiiliversio 
+  
 
 ohjelmiston osa-alueita/lohkoja?
 
@@ -120,8 +116,6 @@ ohjelmiston osa-alueita/lohkoja?
   * Laskutus ?
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
-
-  * Tarkennetaan kuvausta tehtävän mukaisesti ?
 
 ### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
 
