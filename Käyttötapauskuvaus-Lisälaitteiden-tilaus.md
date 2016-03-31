@@ -24,11 +24,11 @@ Käyttäjä Tilaa lisää laitteita
   * Prosessi	
   * PetApp-tunnuksen luominen.
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit	
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+
+
+  * rooli 1 pääkäyttäjä	Kaikki oikeudet
 
 ### Esitiedot/ehdot	
 
@@ -36,13 +36,11 @@ Käyttäjä Tilaa lisää laitteita
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan  osoitetiedot järjestelmään.
+  * 1	 Käsittelijä syöttää ja tallentaa asiakkaan  osoitetiedot järjestelmään.
   * 2	 Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
   * 3	Järjestelmä hakee yleisrekisterijärjestelmästä  asiakkaan käyttäjätiedot. 
-
-(P1)
-  * 4	 Järjestelmä tallentaa rekisteröitymisen kantaan ja ilmoittaa käyttäjälle tallentamisesta.
-  * 5	
+  * 4	 Järjestelmä tallentaa tilauksen kantaan ja ilmoittaa käyttäjälle onnistumisesta
+ 
 ![tilaus](https://www.lucidchart.com/publicSegments/view/92821e9d-0f5e-4e9b-b144-e8d681f68295/image.png)
 
 
@@ -50,25 +48,18 @@ Käyttäjä Tilaa lisää laitteita
  
    * P1	
 
- P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
-HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
-Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
-
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
+ P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. 
 
   * P2	
 	
 ### Lopputulos	
 
-Käyttäjä on rekisteröity sovellukseen ja tiedot on tallennettu tietokantaan. Käyttäjälle on lähetetty sähköposti, joka pitää käydä aktivoimassa. Aktivoinnin jälkeen rekisteröinti on valmis.
+Käyttäjä on tilannut tuoteet. Käyttäjälle on lähetetty sähköposti, jossa on tilausvahvistus. Tämän jälkeen ostotapahtuma on valmis.
 ![mainmenu](https://www.lucidchart.com/publicSegments/view/89af38e1-54ba-47d8-8f8d-17fcdcd1350e/image.png)
 
 [mainmenu](https://www.lucidchart.com/publicSegments/view/89af38e1-54ba-47d8-8f8d-17fcdcd1350e/image.png)
 
 
-v1 Sähköpostin aktivointi tulee tehdä viidentoista (15) minuutin sisällä viesti-ilmoituksen lähettämisestä, muuten rekisteröinti epäonnistuu.
-v2	
-v3	
 
 ### Käyttötiheys	
 
