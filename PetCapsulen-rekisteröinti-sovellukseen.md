@@ -19,7 +19,7 @@ Käyttäjä rekisteröityy ensimmäistä kertaa palveluun
 
 ## Kuva
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
+![](https://www.fluidui.com/editor/live/preview/p_80ynsE83zTXE6kr4MNTpytHvpMBVx3zh.1459416140039)
 
 Alkuperäinen lähde: wikipedia.org
 
