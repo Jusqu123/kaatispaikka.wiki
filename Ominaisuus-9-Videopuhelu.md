@@ -27,8 +27,6 @@ Käyttäjä pystyy soittamaan videopuhelun.
 
 * Käyttäjä näkee live kuvaa soittaessaan videopuhelun
 * Kamera on asennettu
-* Käyttäjällä pitää olla internetyhteys Käyttö laitteessa.
-* Kamera on pitänyt ostaa Petcapsule storesta
 * Käyttäjällä on mahdollisuus sammuttaa tai laitaa äänet käyttöön
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
@@ -40,7 +38,9 @@ Käyttäjä pystyy soittamaan videopuhelun.
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* -
+* Käyttäjällä pitää olla internetyhteys Käyttö laitteessa.
+* Kamera on pitänyt ostaa Petcapsule storesta
+* Puhelu saa kestää korkeintaan 5 minuuttia.
 
 
 ### Testauksessa huomioitavaa:
