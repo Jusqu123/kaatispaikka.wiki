@@ -142,20 +142,20 @@ ohjelmiston osa-alueita/lohkoja?
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
 ### Ominaisuus 1 Sähköpanta
-(http://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-Sähköpanta)
+[Sähköpanta](http://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-Sähköpanta)
   
   * Lisälaite toimii turvallisesti
 
 
 ### Ominaisuus 2 Ruokinta-automaatti
-(https://github.com/JarmoLuostarinen/Kaatopaikka/wiki/Ominaisuus2)
+[Ruokinta-automaatti](https://github.com/JarmoLuostarinen/Kaatopaikka/wiki/Ominaisuus2)
   * Kuvaus
   * Ominaisuuteen liittyvät vaatimukset ?
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
 
 ### Ominaisuus 3 Herkkuautomaatti
-(https://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-Herkkuautomaatti)
+[Herkkuautomaatti](https://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-Herkkuautomaatti)
   * Lemmikin palkitsemiseen tarkoitettu ominaisuus
  
 
@@ -163,18 +163,18 @@ ohjelmiston osa-alueita/lohkoja?
 ### Ominaisuus 7 Pallokone
 * Käyttäjä näkee monta palloa koneessa jäljellä
 
-(https://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-7-:-Pallokone)
+[Pallokone](https://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-7-:-Pallokone)
 
 ### Ominaisuus 8 Lamppu
 * Valaisin
 * Syttyy/sammuu 5 sekunnissa
 
-(https://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-8-Lamppu)
+[Valaisin](https://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-8-Lamppu)
 
 ### Ominaisuus 9 Videopuhelu
 * Käyttäjä kykenee soittamaan videopuhelun
 
-(https://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-9-Videopuhelu)
+[Videopuhelu](https://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-9-Videopuhelu)
 
 ## Käyttötapaukset
 
