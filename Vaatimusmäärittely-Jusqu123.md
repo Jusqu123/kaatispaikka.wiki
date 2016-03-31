@@ -1,7 +1,7 @@
 
 ## Jusqun-palvelun/ohjelmiston vaatimusmäärittely
 
-Dokumentin versionumero 0.01
+Dokumentin versionumero 1.0
 
 ### Materiaalin luokittelu
 
@@ -13,17 +13,13 @@ Jusqu123
 Saamari
 JarmoLuostarinen
 
-## Sisältö
-
-Sisällysluettelo ?
-
 
 ## Johdatus
 
-  * Mikä on tämän dokumentin tehtävä? 
-  * Mihin se liittyy ? 
-  * Tärkeätä tietää
-  * Oleellista lukijalle ?
+  * Harjoitustyön vaatimus määrittely
+  * Perustuu ohjemisto suunnitelun kurssiin 
+  
+ 
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
