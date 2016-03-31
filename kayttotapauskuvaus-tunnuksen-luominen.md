@@ -10,7 +10,7 @@ PetApp-tunnuksen luominen
 
 Käyttäjä rekisteröityy ensimmäistä kertaa palveluun
 
-## Kuva
+
 
 
 ###Laatija	Jusqu123
@@ -19,15 +19,14 @@ Käyttäjä rekisteröityy ensimmäistä kertaa palveluun
   * Prosessi	
   * PetApp-tunnuksen luominen.
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit	
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * rooli 1	esim. käyttäjälä Luku- ja kirjoitusoikeudet
+  
 
 ### Esitiedot/ehdot	
 
-  * Käyttäjä syöttää pyydetyt tiedot. Tämän jälkeen Henkilön pitää kirjautua sovellukseen omilla tunnuksillaan. Sovellus hakee asiakkaan tiedot tietokannasta, jotta asiakkaan kirjautuminen voidaan hyväksyä.
+  * Käyttäjä syöttää pyydetyt tiedot. Sovellus luo käyttäjälle Tilin ja liittää ne tietokantaan, jotta asiakkaan kirjautuminen voidaan hyväksyä.
 
 
 ### Käyttötapauksen kuvaus
