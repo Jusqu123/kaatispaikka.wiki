@@ -38,12 +38,9 @@ Lemmikille voidaan myös laittaa radio kuulumaan.
 
 ### Testauksessa huomioitavaa:
 
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
 
 
-### Aikataulu/Roadmap
-
+* [Testitapaus Musiikin voimakkuus](Testitapaus Musiikin voimakkuus)
 
 
 
