@@ -29,11 +29,14 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 * Laite saa syöttää vain yhden herkun kerrallaan
 * Käyttäjältä pitää kysyä varmistus käskystä.
+* Laitteen pitää sammua virhetilanteessa.
+* Laitteen pitää sammua, jos on käyttämättä 1h
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Uuden herkun saa antaa aikaisintaan viiden minuutin päästä.
-
+* Laitteeseen pitää mahtua vähintään 20 herkkua
+* Laitteen pitää sammua, jos on käyttämättä 1h
 
 ### Ominaisuuteen liittyvät rajaukset
 
