@@ -43,7 +43,6 @@ Omistaja voi täyttää petcapsule sovelluksen kautta lemmikin vesikupin etänä
 * 
 
 
-### Aikataulu/Roadmap
 
 
 
