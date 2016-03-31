@@ -22,7 +22,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![](https://github.com/Jusqu123/kaatispaikka/blob/master/Electric_mock.PNG)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
