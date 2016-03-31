@@ -21,7 +21,7 @@ Käyttäjä rekisteröityy ensimmäistä kertaa palveluun
 	
 ### Käyttäjäroolit	
 
-  * rooli 1	esim. käyttäjälä Luku- ja kirjoitusoikeudet
+  * rooli 1  käyttäjälä Luku- ja kirjoitusoikeudet
   
 
 ### Esitiedot/ehdot	
