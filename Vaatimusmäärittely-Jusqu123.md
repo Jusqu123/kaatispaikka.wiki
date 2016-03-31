@@ -108,12 +108,10 @@ Ohjelmasta on saatavilla
   
 
 ohjelmiston osa-alueita/lohkoja?
-
-  * Hallintapaneeli ?
-  * Tietokanta-palvelut ?
-  * Käyttöliittymät ?
+ 
+  * toimmii WIndows,MAC ja linux käyttöjärjestelmillä
   * Autentikointi ?
-  * Laskutus ?
+  * Laskun voi saada paperi tai e-laskuna
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
