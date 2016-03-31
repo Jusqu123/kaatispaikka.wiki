@@ -32,16 +32,20 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Laitteen pitää sammua virhetilanteessa.
 * Laitteen pitää sammua, jos on käyttämättä 1h
 * Laitteen tulee ilmoittaa herkkujen loppuessa.
+* Laitteen tulee ilmoittaa virhetilanteesta.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Uuden herkun saa antaa aikaisintaan viiden minuutin päästä.
 * Laitteeseen pitää mahtua vähintään 20 herkkua
 * Laitteen pitää sammua, jos on käyttämättä 1h
+* Laitteen pitää reagoida annettuun käskyyn max viiden sekunnin viiveellä
+
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Herkun koko max 5*5cm
+* Herkun koko max 1,5cm*1,5cm
+* Laitteen fyysinen koko ei saa ylittää 30cm*30cm
 
 
 ### Testauksessa huomioitavaa:
