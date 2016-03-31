@@ -54,14 +54,11 @@ JarmoLuostarinen
 ### Sidosryhmät (Stakeholders)
 
 * [Linkki sidosryhmän omaan sivuun](https://www.lucidchart.com/publicSegments/view/8225adf4-808f-495a-86bc-6b2c8f78e706/image.png)
-* Mungo consulting Oy, Palvelun tarjoaja
-* RahoittajaA, yrityksen osakas, Bankoman Oy, osakkeen omistaja 55 %
-* RahoittajaB, Yrityksen osakas, Mauri Bosse, omistaa 5 %
-* TuotantotiimiA, em. yrityksen työntekijät, Kalle, Kille, Pelle ja Pöppö
-* SuurAsiakasA, NordMan Oy, yritysasiakas
-* SuurAsiakasB, Bill Cates Ikkunatehdas, yritysasiakas
-* Bad Man, kiusantekijä
-* Snake Consulting Oy, kilpailija
+* JAMK, palvelun sponsori.
+* Rahoittajaa, Lemmikit on kivoja OY.
+* Tuotantotiimi työntekijät, Sampsa, Jarmo ja Juuso.
+* SuurAsiakas, Kennelit ja eläin hoitokodit.
+* HomePet, Kilpailija
 
 Tunnistetut asiakasprofiilit 
 
