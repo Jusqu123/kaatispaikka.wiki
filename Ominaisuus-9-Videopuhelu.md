@@ -10,10 +10,7 @@ Käyttäjä pystyy soittamaan videopuhelun.
 
 ### Käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-*(https://github.com/Jusqu123/kaatispaikka/wiki/Videopuhelun-soittaminen)
-* (https://github.com/Jusqu123/kaatispaikka/wiki/Video-puhelun-k%C3%A4ytt%C3%A4minen)
+[Videopuhelu] (https://github.com/Jusqu123/kaatispaikka/wiki/K%C3%A4ytt%C3%B6tapaus:-Videopuhelun-soittaminen)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
@@ -30,11 +27,15 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 * Käyttäjä näkee live kuvaa soittaessaan videopuhelun
 * Kamera on asennettu
+* Käyttäjällä pitää olla internetyhteys Käyttö laitteessa.
+* Kamera on pitänyt ostaa Petcapsule storesta
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * kuva tulee 1 sekuunin viiveellä
-* 
+* puhelua ei soiteta jollei saada yhteyttä kameraan
+* Palveluun voi kirjautua vain yhdeltä laitteelta.
+* Videopuhelua ei tallenneta
 
 ### Ominaisuuteen liittyvät rajaukset
 
