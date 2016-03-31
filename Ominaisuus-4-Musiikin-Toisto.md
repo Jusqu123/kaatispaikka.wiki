@@ -30,11 +30,12 @@ Lemmikille voidaan myös laittaa radio kuulumaan.
 * Kappaleen nimi pitää olla näkyvissä
 * Musiikin voimakkuus tulee näkyä näytöllä koko ajan
 
+
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Uuden kappaleen vaihtaminen saa kestää enintään < 5.0 s
 * Sovelluksella saa olla 100 000 käyttäjää yhtäaikaa online-tilassa
-
+* Musiikkia voidaan soittaa vaikka Heiluttaja olisi toiminnassa
 
 ### Ominaisuuteen liittyvät rajaukset
 
