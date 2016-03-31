@@ -31,6 +31,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Käyttäjältä pitää kysyä varmistus käskystä.
 * Laitteen pitää sammua virhetilanteessa.
 * Laitteen pitää sammua, jos on käyttämättä 1h
+* Laitteen tulee ilmoittaa herkkujen loppuessa.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
