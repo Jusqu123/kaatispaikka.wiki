@@ -13,10 +13,9 @@ http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173
 Kiitokset alkuperäisen tekijöille!
 
 
-## PetApp-tunnuksen luominen
+## Lisalaitteiden tilaaminen
 
-Käyttäjä rekisteröityy ensimmäistä kertaa palveluun
-
+Käyttäjä Tilaa lisää laitteita
 ## Kuva
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
@@ -37,8 +36,7 @@ Alkuperäinen lähde: wikipedia.org
 
 ### Esitiedot/ehdot	
 
-  * Käyttäjä syöttää pyydetyt tiedot. Tämän jälkeen Henkilön pitää kirjautua sovellukseen omilla tunnuksillaan. Sovellus hakee asiakkaan tiedot tietokannasta, jotta asiakkaan kirjautuminen voidaan hyväksyä.
-
+  * Käyttäjä syöttää pyydetyt tiedot. Tämän jälkeen Henkilön pitää kirjautua sovellukseen omilla tunnuksillaan. Tämän jälkeen voidaan tilata erinäisiä petcapsule tuotteita
 
 ### Käyttötapauksen kuvaus
 
@@ -78,7 +76,7 @@ v3
 
 ### Käyttötiheys	
 
-Rekisteröinti tehdään vain kerran
+tuotteita voidaan ostaa niin paljon kuin halutaan
 
 ### Muuta	
   [Takaisin Vaatimusmäärittelyyn]( Vaatimusmäärittely Jusqu123 )
