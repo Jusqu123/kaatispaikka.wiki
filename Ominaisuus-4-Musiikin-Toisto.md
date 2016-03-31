@@ -19,6 +19,8 @@ Lemmikille voidaan myös laittaa radio kuulumaan.
 
 ![](https://raw.githubusercontent.com/Jusqu123/kaatispaikka/master/musiccapsule.png)
 
+[Simulointi](https://www.fluidui.com/editor/live/preview/p_Lwae6kTDLBQOiDclUdde9CQmFg40una8.1459419365114)
+
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
