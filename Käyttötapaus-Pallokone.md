@@ -22,6 +22,7 @@ Käyttäjän tulee olla luonut Petcapsule sovellukseen tunnukset.
 * 2. Kirjautuu tunnuksillaan Petcapsuleen
 * 3. Valitsee pallokone ominaisuuden
 * 4. Ampuu pallon
+
 Poikkeukset
 
 * -Jos pallot loppu ei pysty ampua
