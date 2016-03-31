@@ -2,10 +2,6 @@
 
 Käyttäjä hallinnoi Pet capsulen lisä-ominaisuuksia
 
-![](https://github.com/Jusqu123/kaatispaikka/blob/master/Pet-mock3.PNG)
-###[item id?](https://github.com/Jusqu123/kaatispaikka/blob/master/Add_item-mock.PNG)
-###[Adding OK](https://github.com/Jusqu123/kaatispaikka/blob/master/Lis_os_OK-mock.PNG)
-###[Adding failure](https://github.com/Jusqu123/kaatispaikka/blob/master/Lis_os_failure-mock.PNG)
 
 ##Lisälaitteen aktivoiminen
 -Käyttäjä avaa petcapsulen yhteyden
