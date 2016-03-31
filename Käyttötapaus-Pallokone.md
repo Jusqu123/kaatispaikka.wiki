@@ -4,7 +4,7 @@ Käyttäjä Pystyy ampumaan pallon lemmikilleen
 
 [Pallokoneen Lähtö](https://github.com/Jusqu123/kaatispaikka/blob/master/Pallokone%20Mock.PNG)
 
-[Palloammuttu](https://github.com/Jusqu123/kaatispaikka/blob/master/Pallokone%20Mock%202.PNG)
+[Pallo ammuttu](https://github.com/Jusqu123/kaatispaikka/blob/master/Pallokone%20Mock%202.PNG)
 
 
 
