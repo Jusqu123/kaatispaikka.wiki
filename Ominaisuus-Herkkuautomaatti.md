@@ -28,10 +28,12 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Laite saa syöttää vain yhden herkun kerrallaan
+* Käyttäjältä pitää kysyä varmistus käskystä.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Uuden herkun saa antaa aikaisintaan viiden minuutin päästä.
+
 
 ### Ominaisuuteen liittyvät rajaukset
 
