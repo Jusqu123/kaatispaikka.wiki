@@ -16,7 +16,7 @@ Herra X kissa nukkuu vain kun sitä tuuditetaan. Tarvitaan ratkaisu siihen, kun 
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://raw.githubusercontent.com/Jusqu123/kaatispaikka/master/vesipiste.png)
+![](https://raw.githubusercontent.com/Jusqu123/kaatispaikka/master/sleepingcapsule.png)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
