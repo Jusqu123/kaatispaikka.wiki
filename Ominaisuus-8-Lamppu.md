@@ -28,12 +28,14 @@ Kättäjänä haluan että jos olen myöhään ulkona niin voin laitaa lemmikill
 * Käyttäjä voi milloin tahnasa käynnistää/sammutaaa lampun.
 * Lamppu on asennettu oikea oppisesti
 * Ohjelma ilmoittaa kun lammpu on palannut
+* Lampun kirkkautta pitää pysytä säätämään
 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Lampun pitää syttyä/sammua 5 sekunnissa
 * Lamppu saa palaa vain kun käyttäjä on kirjautunut sisään
+* Lampun pitää ei saa olla lemmikin ulottuvilla 
 
 ### Ominaisuuteen liittyvät rajaukset
 
