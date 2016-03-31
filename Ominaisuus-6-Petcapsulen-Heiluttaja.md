@@ -1,7 +1,7 @@
 # Ominaisuus Heiluttaja
 
 * Ominaisuuden vastuuhenkilö: Juuso Jokio
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Status Hyväksytty
 
 ### Kuvaus
 
