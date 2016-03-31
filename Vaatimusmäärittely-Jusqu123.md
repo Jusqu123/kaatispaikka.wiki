@@ -14,13 +14,13 @@ Saamari
 JarmoLuostarinen
 
 ## Sisällysluettelo
-1.Johdatus
-2.Sidosryhmät
-3.Palvelun osa-aluejakso
-4.Tärkeimmät asiakaspolut
-5.Ominaisuudet
-6.Käyttötapaukset
-7.Yleiset vaatimukset (ovat ominaiuuksisen kohdalla)
+* 1.Johdatus
+* 2.Sidosryhmät
+* 3.Palvelun osa-aluejakso
+* 4.Tärkeimmät asiakaspolut
+* 5.Ominaisuudet
+* 6.Käyttötapaukset
+* 7.Yleiset vaatimukset (ovat ominaiuuksisen kohdalla)
 
 
 ## Johdatus
