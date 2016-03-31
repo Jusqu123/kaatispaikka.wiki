@@ -30,12 +30,15 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Panta toimii bluetooth-yhteydellä.
 * Sähköisku voidaan antaa vain eläimen ollessa näkyvillä näyttöpäätteellä.
 * Valinta pitää varmistaa kysymällä "Oletko varma, että haluat käyttää sähköpantaa?"
+* Laitteen pitää sammua, jos käyttäjä ei käytä laitetta tuntiin.
+* Häiriötilanteessa laitteen tulee sammua.
+* Tämän ominaisuuden käynnistäessä käyttäjän henkilöllisyys tulee varmentaa uudelleen.
 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Sähkö-impulssi ei saa kestää yli 10ms
-* Sähkö-impulssin voi antaa vain puolen tunnin välein.
+* Sähkö-impulssin voi antaa minimissään puolen tunnin välein.
 * Laitteen rekisteröijän tulee olla täysi-ikäinen.
 
 ### Ominaisuuteen liittyvät rajaukset
