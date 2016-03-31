@@ -25,17 +25,19 @@ Kättäjänä haluan että jos olen myöhään ulkona niin voin laitaa lemmikill
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä voi milloin tahnasa käynnistää/sammutaaa lampun
+* Käyttäjä voi milloin tahnasa käynnistää/sammutaaa lampun.
+* Lamppu on asennettu oikea oppisesti
+* Ohjelma ilmoittaa kun lammpu on palannut
 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Lampun pitää syttyä/sammua 5 sekunnissa
-* 
+* Lamppu saa palaa vain kun käyttäjä on kirjautunut sisään
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* -
 
 
 ### Testauksessa huomioitavaa:
