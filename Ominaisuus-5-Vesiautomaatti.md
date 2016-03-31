@@ -20,13 +20,17 @@ Omistaja voi täyttää petcapsule sovelluksen kautta lemmikin vesikupin etänä
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
+* Näytöllä pitää nähdä jäljellä olevan veden määrä
 * Veden lämpötila on muokattavissa
+* Lämpötila tulee näkyä näytöllä
+* Ohjelmassa löytyy annostelija
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Vesiautomaatti pitää täyttää manuaalisesti
 * Veden kylmentämiseksi sekaan on laitettava jääpaloja erilliseen täyttöluukkuun
+* Vesiastia pitää olla vesitiivis
+
 
 ### Ominaisuuteen liittyvät rajaukset
 
