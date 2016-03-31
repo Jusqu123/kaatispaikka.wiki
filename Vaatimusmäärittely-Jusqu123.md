@@ -23,41 +23,35 @@ JarmoLuostarinen
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
-  * Mitä määritetyltä palvelulta odotetaan? lyhyesti
-  * Asiakastarina
+  * Tuote siihen, että voit kommunikoida lemmikkisi kanssa vaikket ole kotona
+  * Herra X haluaa tarkastaa lemmikkinsä tilan, kun on matkoilla
 
 ### Tilaaja
 
-  * Kuka on tilaaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+  * JAMK IT
+  
 
 ### Toimittaja
 
-  * Kuka on toimittaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+  * Juuso Jokio
+  * Sampsa Kautto
+  * Jarmo Luostarinen
 
 ### Aikataulu
 
-  * Mitä alustavasti tullaan tekemään ja milloin ?
-  * Kannattaa viedä osaksi projektisuunnitelmaa ?
+  
 
 | Etappi | Alkaa | Loppuu | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
-| Profiiliasiakastapaamiset | 1.2.2017 | 12.2.2017 |  | P3 |
-| Sidosryhmä tapaaminen | 13.2.2017 | |  | P4 |
-| Esi-katselmointi | 25.2.2017 | |  | P1 |
-| Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
+| Profiiliasiakastapaamiset | 1.2.2016 | 12.2.2016 |  | P3 |
+| Sidosryhmä tapaaminen | 10.2.2016 | |  | P4 |
+| Esi-katselmointi | 31.3.2016 | |  | P1 |
+| Vaatimusmäärittely luovutetaan | 4.4.2016 | 30.4.2016 |  | P1 |
 
 ## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
 
 
 ### Sidosryhmät (Stakeholders)
-
-* https://en.wikipedia.org/wiki/Stakeholder_analysis
-* [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
-* Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
-
-Sidosryhmät (esimerkkejä)
 
 * [Linkki sidosryhmän omaan sivuun](https://www.lucidchart.com/publicSegments/view/8225adf4-808f-495a-86bc-6b2c8f78e706/image.png)
 * Mungo consulting Oy, Palvelun tarjoaja
@@ -98,7 +92,6 @@ Tässä linkit jokaiseen tekemäämme asiakasprofiiliin.
 
 Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
 
-  *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
 
 
 ## Palvelun osa-aluejako (Service Domain areas)
@@ -110,7 +103,6 @@ Ohjelmasta on saatavilla
 ohjelmiston osa-alueita/lohkoja?
  
   * toimmii WIndows,MAC ja linux käyttöjärjestelmillä
-  * Autentikointi ?
   * Laskun voi saada paperi tai e-laskuna
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
@@ -136,8 +128,7 @@ ohjelmiston osa-alueita/lohkoja?
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
   * Kirjataan tärkeimmät ominaisuudet
-  * Mitä ovat oleelliset ominaiduudet ?
-  * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
+
 
 ### Ominaisuus 1 Sähköpanta
 [Sähköpanta](http://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-Sähköpanta)
@@ -215,16 +206,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Riskit  (Risks)
 
-   * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..
-   * [Riskienhallinta](https://fi.wikipedia.org/wiki/Riskienhallinta)
-
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|RISK001| Käyttäjämäärän äkillinen lisääntyminen, esim poikkeustilanteen aikana | - | P1 |
-|RISK002| Palvelun käytettävyys heikkenee kovan kuormituksen aikana | Toiminnnallinen |  | P5 |
-|RISK003| Heikon verkkoyhteyden vaikutus palvelun käyttöön | Toiminnnallinen | - | P3 |
-
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
+Tuotteessa ei ole riskejä.
 
 ## Yleiset vaatimukset (Functional Requirements)
 
