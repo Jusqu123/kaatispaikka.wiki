@@ -3,13 +3,7 @@
 
 PetApp-tunnuksen luominen
 
-# Lähde
 
-Tämä wiki-dokumentin runko pohjautuu seuraavaan lähteeseen. 
-
-http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173
-
-Kiitokset alkuperäisen tekijöille!
 
 
 ## PetApp-tunnuksen luominen
@@ -18,9 +12,6 @@ Käyttäjä rekisteröityy ensimmäistä kertaa palveluun
 
 ## Kuva
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
-
-Alkuperäinen lähde: wikipedia.org
 
 ###Laatija	Jusqu123
 
