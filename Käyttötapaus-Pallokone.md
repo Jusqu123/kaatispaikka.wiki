@@ -6,7 +6,7 @@ Käyttäjä Pystyy ampumaan pallon lemmikilleen
 
 Sampsa Kautto
 
-11.02.2016 / Versio Kirjataan laatimispäivä ja versio.
+11.02.2016 / 
 ###Pallokoneen käyttö.
 
 
