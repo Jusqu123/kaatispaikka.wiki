@@ -22,12 +22,12 @@ Herra X kissa nukkuu vain kun sitä tuuditetaan. Tarvitaan ratkaisu siihen, kun 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Käyttäjä näkee jatkuvasti ruudulla "Keinuttaa"-viestin
-
+* Keinutusnopeutta voidaan vaihtaa
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Tähän pitää ostaa erillinen lisälaite
-
+*Tuotteeseen voidaan lisätä pehmusteitä
 
 ### Ominaisuuteen liittyvät rajaukset
 
@@ -37,7 +37,7 @@ Herra X kissa nukkuu vain kun sitä tuuditetaan. Tarvitaan ratkaisu siihen, kun 
 ### Testauksessa huomioitavaa:
 
 * Keinutusnopeus on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
+
 
 
 
