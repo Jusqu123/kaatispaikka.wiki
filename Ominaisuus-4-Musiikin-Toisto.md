@@ -25,12 +25,16 @@ Lemmikille voidaan myös laittaa radio kuulumaan.
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Käyttäjä näkee jatkuvasti ruudulla "Petcapsule"-logon
-*
+* Radio voidaan kytkeä päälle napista
+* Musiikki voidaan kytkeä päälle napista
+* Kappaleen nimi pitää olla näkyvissä
+* Musiikin voimakkuus tulee näkyä näytöllä koko ajan
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Uuden kappaleen vaihtaminen saa kestää enintään < 5.0 s
-* 
+* Sovelluksella saa olla 100 000 käyttäjää yhtäaikaa online-tilassa
+
 
 ### Ominaisuuteen liittyvät rajaukset
 
