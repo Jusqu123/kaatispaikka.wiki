@@ -2,6 +2,8 @@
 
 Käyttäjä Pystyy ampumaan pallon lemmikilleen
 
+[MORO](http://ninjamock.com/Designer/Workplace/2891726/Page1)
+
 [Pallokoneen Lähtö](https://github.com/Jusqu123/kaatispaikka/blob/master/Pallokone%20Mock.PNG)
 
 [Pallo ammuttu](https://github.com/Jusqu123/kaatispaikka/blob/master/Pallokone%20Mock%202.PNG)
