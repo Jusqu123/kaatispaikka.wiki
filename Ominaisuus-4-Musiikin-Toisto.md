@@ -39,7 +39,7 @@ Lemmikille voidaan myös laittaa radio kuulumaan.
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+
 * Äänen voimakkuus on rajoitettu 50 dsb
 * Radio ja oma musiikki ei voi soida yhtäaikaa
 
