@@ -1,19 +1,12 @@
 # Ominaisuus Vesiautomaatti
 
 * Ominaisuuden vastuuhenkilö: Juuso Jokio
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Status Ehdotus
 
 ### Kuvaus
 
 Omistaja voi täyttää petcapsule sovelluksen kautta lemmikin vesikupin etänä.
 
-
-### Käyttötapaukset (Use Cases)
-
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-* [Use Case 1](link to use case)
-* [Use Case 1](link to use case)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
