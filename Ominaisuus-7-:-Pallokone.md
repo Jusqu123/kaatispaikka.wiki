@@ -26,12 +26,14 @@ Käyttäjän haluan että lemmikkini saa liikuntaa vaikka en ole itse paikalla
 * Käyttäjä näkee kuinka monta palloa koneessa on jäljellä
 * Palloja max 15
 * Käyttäjä lataa itse tykin paikan päällä
+* On kirjautunut palveluun sisään
 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-*Pallo ei saa lentää kovempaa kuin 1 metrin pituudelle
+* Pallo ei saa lentää kovempaa kuin 1 metrin pituudelle
 * Pallo saa olla halkaisijaltaan 15 cm 
+* Pallo lähtee viimeistään 5 sekunttia käskyn annosta
 
 ### Ominaisuuteen liittyvät rajaukset
 
