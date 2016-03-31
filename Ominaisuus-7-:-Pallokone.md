@@ -41,7 +41,7 @@ Käyttäjän haluan että lemmikkini saa liikuntaa vaikka en ole itse paikalla
 ### Testauksessa huomioitavaa:
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
+* [Testit](https://github.com/Jusqu123/kaatispaikka/wiki/Testitapaus-:-Pallokoneen-pallojen-ampuminen)
 
 
 ### Aikataulu/Roadmap
