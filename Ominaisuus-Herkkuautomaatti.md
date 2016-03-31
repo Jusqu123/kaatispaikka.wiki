@@ -17,9 +17,8 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että voin palkita lemmikkini hyvästä käytöksestä herkuilla.
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* Käyttäjänä haluan, että voin palkita lemmikkini hyvästä käytöksestä herkuilla.
+
 
 ### Käyttöliittymänäkymä/mock
 
@@ -28,23 +27,20 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Laite saa syöttää vain yhden herkun kerrallaan
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Uuden herkun saa antaa aikaisintaan viiden minuutin päästä.
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Herkun koko max 5*5cm
 
 
 ### Testauksessa huomioitavaa:
 
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
+* Laite ei saa jumiutua toiminnassa.
 
 
 ### Aikataulu/Roadmap
