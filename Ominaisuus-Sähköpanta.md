@@ -33,6 +33,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Laitteen pitää sammua, jos käyttäjä ei käytä laitetta tuntiin.
 * Häiriötilanteessa laitteen tulee sammua.
 * Tämän ominaisuuden käynnistäessä käyttäjän henkilöllisyys tulee varmentaa uudelleen.
+* Ohjelma ilmoittaa, jos akku on lopussa.
 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
@@ -40,6 +41,8 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Sähkö-impulssi ei saa kestää yli 10ms
 * Sähkö-impulssin voi antaa minimissään puolen tunnin välein.
 * Laitteen rekisteröijän tulee olla täysi-ikäinen.
+* Sähkö-impulssi ei saa olla liian voimakas.
+* Akun tulee kestää 8h käytössä
 
 ### Ominaisuuteen liittyvät rajaukset
 
