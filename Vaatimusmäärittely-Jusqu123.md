@@ -221,17 +221,17 @@ Tuotteessa ei ole riskejä.
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|YVA0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Tekninen | "ASAP"-tuotantotiimi | P1 |
-|YVA0002| Palvelun täytyy toimia Windows Phonessa | totetutus |  "ASAP"-tuotantotiimi | P2 |
-|YVA0003| Palvelun täytyy toimia Windows 95:ssa, koska johtajalla on moinen koneessaan! | totetuts |  "ASAP"-tuotantotiimi | P5 |
+|YVA0001| Petcapsule toimii Windows,Linux ja MAC käyttöjärjestelmissä | Tekninen | "JJS"-tuotantotiimi | P1 |
+|YVA0002| Palvelun täytyy tomia Android puhelimissa | totetutus |  "JJS"-tuotantotiimi | P2 |
+|YVA0003| Täytyy toimia myös Lumialla , koska jollakin on sellainen vielä| totetuts |  "ASAP"-tuotantotiimi | P5 |
 
 ## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |VAT0001|  | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
-|VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |  "ASAP"-tuotantotiimi | P5 |
-|VAT0003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen |  "ASAP"-tuotantotiimi | P3 |
+|VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa ja käyttäjätunnuksen | Toiminnnallinen |  "JJS"-tuotantotiimi | P5 |
+|VAT0003| Kirjautumisen voi tallentaa muistiin | Toiminnnallinen |  "JJS"-tuotantotiimi | P3 |
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
@@ -242,17 +242,14 @@ Tuotteessa ei ole riskejä.
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus | "ASAP"-tuotantotiimi | P1 |
-|VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  "ASAP"-tuotantotiimi | P5 |
-|VAL0203| Käyttäjän tiedot on salattavat | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
+|VAL0201| Palveluun voi kirjautua vain yhdestä laitteesta kerralla | Stabilisuus | "ASAP"-tuotantotiimi | P1 |
+||VAL0202| Käyttäjän tiedot on salattavat | Tietoturva |  "JJS"-tuotantotiimi | P3 |
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
 ### Käytettävyys
 
-  * Mitä on otettava huomioon ?
-  * Asiakkaan toiveet ?
-  * Teknologiset osa-alueet/asiat, jotka vaikuttavat käytettävyyteen?
+  * Toimii kotimaassa ja ulkomailla
 
 # Käyttöliittymä prototyyppi
 
