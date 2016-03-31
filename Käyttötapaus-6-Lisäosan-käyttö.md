@@ -14,8 +14,8 @@ Jarmo Luostarinen.
 
 Prosessi 
 
-* rooli 1 esim. käyttäjällä kaikki oikeudet 
-* rooli 2 esim. Valvojalla oikeus sulkea/avata tunnukset
+* rooli 1  käyttäjällä kaikki oikeudet 
+* rooli 2  Valvojalla oikeus sulkea/avata tunnukset
 
 ##Esitiedot/ehdot
 
