@@ -142,13 +142,10 @@ ohjelmiston osa-alueita/lohkoja?
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
 ### Ominaisuus 1 Sähköpanta
-(https://github.com/JarmoLuostarinen/Kaatopaikka/wiki/Ominaisuus1)
-  * Lisälaitteiden Tilaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-Verkkokauppa
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
-Tietojen suojaus
+(http://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-Sähköpanta)
+  
+  * Lisälaite toimii turvallisesti
+
 
 ### Ominaisuus 2 Ruokinta-automaatti
 (https://github.com/JarmoLuostarinen/Kaatopaikka/wiki/Ominaisuus2)
@@ -158,20 +155,10 @@ Tietojen suojaus
   * Testauksessa huomioitavaa
 
 ### Ominaisuus 3 Herkkuautomaatti
-(https://github.com/JarmoLuostarinen/Kaatopaikka/wiki/Ominaisuuskuvaus3)
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+(https://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-Herkkuautomaatti)
+  * Lemmikin palkitsemiseen tarkoitettu ominaisuus
+ 
 
-### Ominaisuus 4
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
 
 ### Ominaisuus 7 Pallokone
 * Käyttäjä näkee monta palloa koneessa jäljellä
