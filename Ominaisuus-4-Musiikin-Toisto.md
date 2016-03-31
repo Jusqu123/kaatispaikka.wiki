@@ -1,25 +1,19 @@
 # Ominaisuus Musiikin Toisto
 
 * Ominaisuuden vastuuhenkilö: Juuso Jokio
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Status Hyväksytty
 
 ### Kuvaus
 
 Omistaja voi soittaa lemmikilleen musiikkia pet capsule sovellukseen linkitetyn puhelimen kautta etänä.
 Lemmikille voidaan myös laittaa radio kuulumaan.
 
-### Käyttötapaukset (Use Cases)
-
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-* [Use Case 1](link to use case)
-* [Use Case 1](link to use case)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että pystyn ajastamaan musiikin keston ja musiikin äänenvoimakkuuden, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että musiikkia ei voida soittaa montaa tuntia putkeen
+* Käyttäjänä haluan, että pystyn ajastamaan musiikin keston ja musiikin äänenvoimakkuuden, koska se tuo minulle turvallisen olon
+* Ylläpitäjänä haluan, että musiikkia ei voida soittaa montaa tuntia putkeen
 
 ### Käyttöliittymänäkymä/mock
 
