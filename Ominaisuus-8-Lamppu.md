@@ -39,7 +39,8 @@ Kättäjänä haluan että jos olen myöhään ulkona niin voin laitaa lemmikill
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* -
+* Polttimo saa olla vain 8 wattinen
+* Pitää energian säästölamppu
 
 
 ### Testauksessa huomioitavaa:
