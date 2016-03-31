@@ -34,8 +34,9 @@ Omistaja voi täyttää petcapsule sovelluksen kautta lemmikin vesikupin etänä
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* 
-
+* vesi ei saa olla epäpuhdasta
+* Vesi pitää vaihtaa teityin väliajoin
+* Vettä ei saa lisätä liikaa 
 
 ### Testauksessa huomioitavaa:
 
