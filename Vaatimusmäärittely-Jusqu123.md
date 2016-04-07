@@ -88,7 +88,7 @@ Tässä linkit jokaiseen tekemäämme asiakasprofiiliin.
 
 ## Sidosryhmäkartta (Stakeholder map)
 
-![](https://www.lucidchart.com/publicSegments/view/a22d9116-602d-4e80-a576-af3f53a1d4b5/image.png)
+![](https://raw.githubusercontent.com/Jusqu123/kaatispaikka/3de5f9601f8bb075c17cc3c34c7bffee76c00907/p%C3%A4ivitetty%20Sidosryhm%C3%A4suhteet.png)
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 ![Käyttöönotto-Blueprint](https://www.lucidchart.com/publicSegments/view/7d3ef870-922e-4099-a7b0-3844d8998b0b/image.png)
