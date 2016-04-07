@@ -239,8 +239,8 @@ Tuotteessa ei ole riskejä.
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |VAT0001|  | Toiminnnallinen | "ASAP"-tuotantotiimi | "JJS"-tuotantotiimi | P1 |
-|VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa ja käyttäjätunnuksen | Toiminnnallinen |  "JJS"-tuotantotiimi | P5 |
-|VAT0003| Kirjautumisen voi tallentaa muistiin | Toiminnnallinen |  "JJS"-tuotantotiimi | P3 |
+|VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa ja käyttäjätunnuksen | Toiminnnallinen |  "JJS"-tuotantotiimi | Alihankkija | P5 |
+|VAT0003| Kirjautumisen voi tallentaa muistiin | Toiminnnallinen |  "JJS"-tuotantotiimi | Alihankkija | P3 |
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
