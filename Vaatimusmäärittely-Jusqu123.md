@@ -230,9 +230,9 @@ Tuotteessa ei ole riskejä.
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|YVA0001| Petcapsule toimii Windows,Linux ja MAC käyttöjärjestelmissä | Tekninen | "JJS"-tuotantotiimi | P1 |
-|YVA0002| Palvelun täytyy tomia Android puhelimissa | totetutus |  "JJS"-tuotantotiimi | P2 |
-|YVA0003| Täytyy toimia myös Lumialla , koska jollakin on sellainen vielä| totetuts |  "ASAP"-tuotantotiimi | P5 |
+|YVA0001| Petcapsule toimii Windows,Linux ja MAC käyttöjärjestelmissä | Tekninen | "JJS"-tuotantotiimi | Kaikki | P1| 
+|YVA0002| Palvelun täytyy tomia Android puhelimissa | totetutus |  "JJS"-tuotantotiimi | Kaikki | P2 |
+|YVA0003| Täytyy toimia myös Lumialla , koska jollakin on sellainen vielä| totetuts |  "JJS"-tuotantotiimi | Kaikki | P5 |
 
 ## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
 
