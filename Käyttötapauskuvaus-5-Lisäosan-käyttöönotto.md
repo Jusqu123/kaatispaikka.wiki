@@ -24,7 +24,7 @@ Prosessi
 * rooli 2 esim. Valvojalla oikeus sulkea/avata tunnukset
 
 ###Esitiedot/ehdot
-
+![Lisäosan käyttöönotto](https://github.com/Jusqu123/kaatispaikka/blob/master/Lis%C3%A4laitteenhallinta.PNG)
 Käyttäjän tulee olla kirjautunut Petcapsuleen ennen lisäosien aktivoimista.
 
 * 1 Käyttäjä avaa petcapsulen yhteyden.
