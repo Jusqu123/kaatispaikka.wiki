@@ -20,7 +20,7 @@ JarmoLuostarinen
 * 4.Tärkeimmät asiakaspolut
 * 5.Ominaisuudet
 * 6.Käyttötapaukset
-* 7.Yleiset vaatimukset (ovat ominaiuuksisen kohdalla)
+* 7.Yleiset vaatimukset (ovat ominaisuuksisen kohdalla)
 
 
 ## Johdatus
@@ -120,7 +120,7 @@ ohjelmiston osa-alueita/lohkoja?
 [käyttöönotto](https://www.lucidchart.com/publicSegments/view/8fe0c3bc-b795-447f-8b49-6ae2a895b148/image.png)
 
 
-### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
+### Asiakaspolku tuotteen lisäosankäyttö [asiakasprofiili_2] näkökulmasta
 
 * Lisäosan käyttö
 ![](https://www.lucidchart.com/publicSegments/view/6372925d-6aff-41d7-a600-046eb359a3c9/image.png)
@@ -133,8 +133,10 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-  * Kirjataan tärkeimmät ominaisuudet
-
+  * Pallokone
+  * Sähköpanta
+  * Videopuhelu
+  * Vesiautomaatti
 
 ### Ominaisuus 1 Sähköpanta
 [Sähköpanta](http://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-Sähköpanta)
@@ -144,10 +146,8 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Ominaisuus 2 Ruokinta-automaatti
 [Ruokinta-automaatti](https://github.com/JarmoLuostarinen/Kaatopaikka/wiki/Ominaisuus2)
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * Lemmikin ruokkimiseen tarkoitettu ominaisuus
+  
 
 ### Ominaisuus 3 Herkkuautomaatti
 [Herkkuautomaatti](https://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-Herkkuautomaatti)
@@ -238,7 +238,7 @@ Tuotteessa ei ole riskejä.
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAT0001|  | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
+|VAT0001|  | Toiminnnallinen | "ASAP"-tuotantotiimi | "JJS"-tuotantotiimi | P1 |
 |VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa ja käyttäjätunnuksen | Toiminnnallinen |  "JJS"-tuotantotiimi | P5 |
 |VAT0003| Kirjautumisen voi tallentaa muistiin | Toiminnnallinen |  "JJS"-tuotantotiimi | P3 |
 
