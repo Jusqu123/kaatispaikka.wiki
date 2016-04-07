@@ -2,7 +2,7 @@
 
 Käyttäjä hallinnoi Pet capsulen lisä-ominaisuuksia
 
-Kuva
+![Lisälaitteen hallinta](https://github.com/Jusqu123/kaatispaikka/blob/master/Lis%C3%A4laitteenhallinta.PNG)
 
 
 
