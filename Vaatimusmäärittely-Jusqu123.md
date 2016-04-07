@@ -113,12 +113,6 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
-### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
-
-![käyttöönotto](https://www.lucidchart.com/publicSegments/view/8fe0c3bc-b795-447f-8b49-6ae2a895b148/image.png)
-
-[käyttöönotto](https://www.lucidchart.com/publicSegments/view/8fe0c3bc-b795-447f-8b49-6ae2a895b148/image.png)
-
 
 ### Asiakaspolku tuotteen lisäosankäyttö [asiakasprofiili_2] näkökulmasta
 
