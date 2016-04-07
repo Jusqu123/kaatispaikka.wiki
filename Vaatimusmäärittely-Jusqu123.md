@@ -251,7 +251,7 @@ Tuotteessa ei ole riskejä.
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAL0201| Palveluun voi kirjautua vain yhdestä laitteesta kerralla | Stabilisuus | "ASAP"-tuotantotiimi | P1 |
+|VAL0201| Palveluun voi kirjautua vain yhdestä laitteesta kerralla | Stabilisuus | Tietoturva | "JJS"-tuotantotiimi | P1 |
 ||VAL0202| Käyttäjän tiedot on salattavat | Tietoturva |  "JJS"-tuotantotiimi | P3 |
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
